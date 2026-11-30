@@ -1,4 +1,4 @@
-**SG Tech Market Radar — Snapshot 2026-11-23**
+**SG Tech Market Radar — Snapshot 2026-11-30**
 
 - Jobs analyzed: `536`
 - Hottest tracked topic: `Software Engineer`
