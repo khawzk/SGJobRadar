@@ -1,6 +1,6 @@
-**SG Tech Market Radar — Snapshot 2026-12-14**
+**SG Tech Market Radar — Snapshot 2026-12-21**
 
-- Jobs analyzed: `536`
+- Jobs analyzed: `510`
 - Hottest tracked topic: `Software Engineer`
 - Top skillset: `Cloud & DevOps`
 - AI direction to dive deeper: `Generative AI`
