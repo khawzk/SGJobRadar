@@ -1,158 +1,158 @@
 {
-  "generated_at": "2026-12-21T07:03:03.235905+00:00",
-  "week_start": "2026-12-21",
+  "generated_at": "2026-12-28T07:55:21.197634+00:00",
+  "week_start": "2026-12-28",
   "markets": [
     "SG"
   ],
   "source_note": "Data source: Adzuna API. Focused on IT, software, AI, cloud, DevOps, data, and cybersecurity searches.",
   "comparison": {
     "has_previous_week": true,
-    "previous_week_start": "2026-12-14"
+    "previous_week_start": "2026-12-21"
   },
   "overview": {
-    "sampled_jobs": 510,
-    "total_jobs": 510,
-    "market_matches": 5593,
-    "sg_jobs": 510,
+    "sampled_jobs": 502,
+    "total_jobs": 502,
+    "market_matches": 5208,
+    "sg_jobs": 502,
     "us_jobs": 0,
     "top_categories": [
       {
         "name": "IT Jobs",
-        "job_count": 510
+        "job_count": 502
       }
     ]
   },
   "demand_clusters": [
     {
       "name": "software engineer",
-      "job_count": 1428
+      "job_count": 1342
     },
     {
       "name": "data engineer",
-      "job_count": 1142
-    },
-    {
-      "name": "cybersecurity",
-      "job_count": 933
+      "job_count": 1043
     },
     {
       "name": "AI engineer",
-      "job_count": 907
+      "job_count": 852
+    },
+    {
+      "name": "cybersecurity",
+      "job_count": 832
     },
     {
       "name": "cloud engineer",
-      "job_count": 466
+      "job_count": 439
     },
     {
       "name": "devops engineer",
-      "job_count": 253
+      "job_count": 238
     },
     {
       "name": "backend developer",
-      "job_count": 208
+      "job_count": 210
     },
     {
       "name": "frontend developer",
-      "job_count": 131
+      "job_count": 132
     },
     {
       "name": "machine learning engineer",
-      "job_count": 125
+      "job_count": 120
     }
   ],
   "top_skills": [
     {
       "name": "Cybersecurity",
-      "job_count": 69,
+      "job_count": 71,
       "previous_count": 69,
-      "change": 0,
-      "growth_rate": 0.0
+      "change": 2,
+      "growth_rate": 0.028985507246376812
     },
     {
       "name": "AWS",
       "job_count": 37,
-      "previous_count": 51,
-      "change": -14,
-      "growth_rate": -0.27450980392156865
+      "previous_count": 37,
+      "change": 0,
+      "growth_rate": 0.0
     },
     {
       "name": "Java",
-      "job_count": 33,
-      "previous_count": 43,
-      "change": -10,
-      "growth_rate": -0.23255813953488372
-    },
-    {
-      "name": "Python",
-      "job_count": 32,
-      "previous_count": 36,
-      "change": -4,
-      "growth_rate": -0.1111111111111111
+      "job_count": 34,
+      "previous_count": 33,
+      "change": 1,
+      "growth_rate": 0.030303030303030304
     },
     {
       "name": "CI/CD",
-      "job_count": 27,
-      "previous_count": 39,
-      "change": -12,
-      "growth_rate": -0.3076923076923077
+      "job_count": 28,
+      "previous_count": 27,
+      "change": 1,
+      "growth_rate": 0.037037037037037035
     },
     {
       "name": "React",
-      "job_count": 24,
-      "previous_count": 26,
-      "change": -2,
-      "growth_rate": -0.07692307692307693
+      "job_count": 26,
+      "previous_count": 24,
+      "change": 2,
+      "growth_rate": 0.08333333333333333
+    },
+    {
+      "name": "Python",
+      "job_count": 25,
+      "previous_count": 32,
+      "change": -7,
+      "growth_rate": -0.21875
     },
     {
       "name": "Azure",
-      "job_count": 20,
-      "previous_count": 34,
-      "change": -14,
-      "growth_rate": -0.4117647058823529
+      "job_count": 21,
+      "previous_count": 20,
+      "change": 1,
+      "growth_rate": 0.05
     },
     {
-      "name": "SQL",
-      "job_count": 19,
-      "previous_count": 27,
-      "change": -8,
-      "growth_rate": -0.2962962962962963
+      "name": "LLM",
+      "job_count": 20,
+      "previous_count": 18,
+      "change": 2,
+      "growth_rate": 0.1111111111111111
     },
     {
       "name": "Kubernetes",
       "job_count": 19,
-      "previous_count": 23,
-      "change": -4,
-      "growth_rate": -0.17391304347826086
+      "previous_count": 19,
+      "change": 0,
+      "growth_rate": 0.0
     },
     {
-      "name": "LLM",
-      "job_count": 18,
-      "previous_count": 23,
+      "name": "SQL",
+      "job_count": 14,
+      "previous_count": 19,
       "change": -5,
-      "growth_rate": -0.21739130434782608
+      "growth_rate": -0.2631578947368421
+    },
+    {
+      "name": "TypeScript",
+      "job_count": 13,
+      "previous_count": 0,
+      "change": 13,
+      "growth_rate": null
     },
     {
       "name": "GCP",
-      "job_count": 16,
-      "previous_count": 0,
-      "change": 16,
-      "growth_rate": null
-    },
-    {
-      "name": "JavaScript",
-      "job_count": 12,
-      "previous_count": 0,
-      "change": 12,
-      "growth_rate": null
+      "job_count": 13,
+      "previous_count": 16,
+      "change": -3,
+      "growth_rate": -0.1875
     }
   ],
   "skill_groups": [
     {
       "name": "Cloud & DevOps",
-      "total_mentions": 150,
-      "share": 0.3472222222222222,
-      "previous_count": 222,
-      "change": -72,
+      "total_mentions": 148,
+      "share": 0.34579439252336447,
+      "previous_count": 150,
+      "change": -2,
       "top_skills": [
         {
           "name": "AWS",
@@ -160,11 +160,11 @@
         },
         {
           "name": "CI/CD",
-          "job_count": 27
+          "job_count": 28
         },
         {
           "name": "Azure",
-          "job_count": 20
+          "job_count": 21
         },
         {
           "name": "Kubernetes",
@@ -172,7 +172,7 @@
         },
         {
           "name": "GCP",
-          "job_count": 16
+          "job_count": 13
         },
         {
           "name": "Docker",
@@ -182,11 +182,11 @@
       "subcategories": [
         {
           "name": "Cloud Platform",
-          "job_count": 73
+          "job_count": 71
         },
         {
           "name": "Delivery Automation",
-          "job_count": 30
+          "job_count": 31
         },
         {
           "name": "Orchestration",
@@ -203,94 +203,94 @@
         {
           "name": "Systems",
           "job_count": 5
-        },
-        {
-          "name": "Observability",
-          "job_count": 1
         }
       ]
     },
     {
       "name": "AI & Data",
-      "total_mentions": 94,
-      "share": 0.2175925925925926,
-      "previous_count": 113,
-      "change": -19,
+      "total_mentions": 85,
+      "share": 0.1985981308411215,
+      "previous_count": 94,
+      "change": -9,
       "top_skills": [
         {
           "name": "Python",
-          "job_count": 32
-        },
-        {
-          "name": "SQL",
-          "job_count": 19
+          "job_count": 25
         },
         {
           "name": "LLM",
-          "job_count": 18
+          "job_count": 20
+        },
+        {
+          "name": "SQL",
+          "job_count": 14
         },
         {
           "name": "MLOps",
-          "job_count": 11
+          "job_count": 10
+        },
+        {
+          "name": "Embeddings",
+          "job_count": 4
         },
         {
           "name": "Spark",
           "job_count": 4
-        },
-        {
-          "name": "RAG",
-          "job_count": 3
         }
       ],
       "subcategories": [
         {
           "name": "Core AI/Data Language",
-          "job_count": 32
+          "job_count": 25
         },
         {
           "name": "Generative AI",
-          "job_count": 21
+          "job_count": 23
         },
         {
           "name": "Data Foundation",
-          "job_count": 19
+          "job_count": 14
         },
         {
           "name": "MLOps",
-          "job_count": 11
+          "job_count": 10
+        },
+        {
+          "name": "Retrieval Infrastructure",
+          "job_count": 4
         },
         {
           "name": "Data Engineering",
           "job_count": 4
         },
         {
-          "name": "AI App Framework",
-          "job_count": 3
-        },
-        {
-          "name": "Retrieval Infrastructure",
+          "name": "Model API",
           "job_count": 2
         },
         {
-          "name": "Model API",
+          "name": "ML Framework",
           "job_count": 1
         }
       ]
     },
     {
       "name": "Security",
-      "total_mentions": 74,
-      "share": 0.1712962962962963,
+      "total_mentions": 76,
+      "share": 0.17757009345794392,
       "previous_count": 74,
-      "change": 0,
+      "change": 2,
       "top_skills": [
         {
           "name": "Cybersecurity",
-          "job_count": 69
+          "job_count": 71
         },
         {
           "name": "IAM",
-          "job_count": 4
+          "job_count": 3
+        },
+        {
+          "name": "SIEM",
+          "job_count": 1
         },
         {
           "name": "SOC",
@@ -300,11 +300,15 @@
       "subcategories": [
         {
           "name": "Security Foundation",
-          "job_count": 69
+          "job_count": 71
         },
         {
           "name": "Identity Security",
-          "job_count": 4
+          "job_count": 3
+        },
+        {
+          "name": "Security Monitoring",
+          "job_count": 1
         },
         {
           "name": "Security Operations",
@@ -314,22 +318,22 @@
     },
     {
       "name": "Frontend",
-      "total_mentions": 59,
-      "share": 0.13657407407407407,
-      "previous_count": 74,
-      "change": -15,
+      "total_mentions": 62,
+      "share": 0.14485981308411214,
+      "previous_count": 59,
+      "change": 3,
       "top_skills": [
         {
           "name": "React",
-          "job_count": 24
+          "job_count": 26
+        },
+        {
+          "name": "TypeScript",
+          "job_count": 13
         },
         {
           "name": "JavaScript",
           "job_count": 12
-        },
-        {
-          "name": "TypeScript",
-          "job_count": 11
         },
         {
           "name": "Angular",
@@ -337,7 +341,7 @@
         },
         {
           "name": "Next.js",
-          "job_count": 3
+          "job_count": 2
         },
         {
           "name": "Vue",
@@ -347,63 +351,63 @@
       "subcategories": [
         {
           "name": "Frontend Framework",
-          "job_count": 36
+          "job_count": 37
         },
         {
           "name": "Frontend Language",
-          "job_count": 23
+          "job_count": 25
         }
       ]
     },
     {
       "name": "Backend",
-      "total_mentions": 52,
-      "share": 0.12037037037037036,
-      "previous_count": 66,
-      "change": -14,
+      "total_mentions": 53,
+      "share": 0.12383177570093458,
+      "previous_count": 52,
+      "change": 1,
       "top_skills": [
         {
           "name": "Java",
-          "job_count": 33
+          "job_count": 34
         },
         {
           "name": "Node.js",
-          "job_count": 8
+          "job_count": 11
         },
         {
           "name": "Go",
-          "job_count": 7
+          "job_count": 5
         },
         {
           "name": "Kafka",
-          "job_count": 4
+          "job_count": 3
         }
       ],
       "subcategories": [
         {
           "name": "Backend Language",
-          "job_count": 40
+          "job_count": 39
         },
         {
           "name": "Backend Runtime",
-          "job_count": 8
+          "job_count": 11
         },
         {
           "name": "Event Streaming",
-          "job_count": 4
+          "job_count": 3
         }
       ]
     },
     {
       "name": "BI & Analytics",
-      "total_mentions": 3,
-      "share": 0.006944444444444444,
-      "previous_count": 2,
+      "total_mentions": 4,
+      "share": 0.009345794392523364,
+      "previous_count": 3,
       "change": 1,
       "top_skills": [
         {
           "name": "Power BI",
-          "job_count": 2
+          "job_count": 3
         },
         {
           "name": "Tableau",
@@ -413,7 +417,7 @@
       "subcategories": [
         {
           "name": "BI Platform",
-          "job_count": 3
+          "job_count": 4
         }
       ]
     }
@@ -427,7 +431,7 @@
         "Python",
         "LLM",
         "MLOps",
-        "RAG"
+        "Embeddings"
       ],
       "project": "Build a RAG-based job intelligence assistant with evaluation, source citations, and weekly skill trend memory."
     },
@@ -448,68 +452,68 @@
     "sampled_jobs": [
       {
         "label": "Prev",
-        "value": 418,
+        "value": 412,
         "estimated": true
       },
       {
         "label": "Mid",
-        "value": 464,
+        "value": 457,
         "estimated": true
       },
       {
         "label": "Now",
-        "value": 510,
+        "value": 502,
         "estimated": false
       }
     ],
     "market_matches": [
       {
         "label": "Prev",
-        "value": 4586,
+        "value": 4271,
         "estimated": true
       },
       {
         "label": "Mid",
-        "value": 5090,
+        "value": 4740,
         "estimated": true
       },
       {
         "label": "Now",
-        "value": 5593,
+        "value": 5208,
         "estimated": false
       }
     ],
     "cloud_devops": [
       {
         "label": "Prev",
-        "value": 123,
+        "value": 121,
         "estimated": true
       },
       {
         "label": "Mid",
-        "value": 136,
+        "value": 134,
         "estimated": true
       },
       {
         "label": "Now",
-        "value": 150,
+        "value": 148,
         "estimated": false
       }
     ],
     "ai_data": [
       {
         "label": "Prev",
-        "value": 77,
+        "value": 70,
         "estimated": true
       },
       {
         "label": "Mid",
-        "value": 86,
+        "value": 78,
         "estimated": true
       },
       {
         "label": "Now",
-        "value": 94,
+        "value": 85,
         "estimated": false
       }
     ]
@@ -517,110 +521,103 @@
   "growing_skills": [
     {
       "name": "Cybersecurity",
-      "job_count": 69,
+      "job_count": 71,
       "previous_count": 69,
-      "change": 0,
-      "growth_rate": 0.0
+      "change": 2,
+      "growth_rate": 0.028985507246376812
     },
     {
       "name": "AWS",
       "job_count": 37,
-      "previous_count": 51,
-      "change": -14,
-      "growth_rate": -0.27450980392156865
+      "previous_count": 37,
+      "change": 0,
+      "growth_rate": 0.0
     },
     {
       "name": "Java",
-      "job_count": 33,
-      "previous_count": 43,
-      "change": -10,
-      "growth_rate": -0.23255813953488372
-    },
-    {
-      "name": "Python",
-      "job_count": 32,
-      "previous_count": 36,
-      "change": -4,
-      "growth_rate": -0.1111111111111111
+      "job_count": 34,
+      "previous_count": 33,
+      "change": 1,
+      "growth_rate": 0.030303030303030304
     },
     {
       "name": "CI/CD",
-      "job_count": 27,
-      "previous_count": 39,
-      "change": -12,
-      "growth_rate": -0.3076923076923077
+      "job_count": 28,
+      "previous_count": 27,
+      "change": 1,
+      "growth_rate": 0.037037037037037035
     },
     {
       "name": "React",
-      "job_count": 24,
-      "previous_count": 26,
-      "change": -2,
-      "growth_rate": -0.07692307692307693
+      "job_count": 26,
+      "previous_count": 24,
+      "change": 2,
+      "growth_rate": 0.08333333333333333
+    },
+    {
+      "name": "Python",
+      "job_count": 25,
+      "previous_count": 32,
+      "change": -7,
+      "growth_rate": -0.21875
     },
     {
       "name": "Azure",
-      "job_count": 20,
-      "previous_count": 34,
-      "change": -14,
-      "growth_rate": -0.4117647058823529
+      "job_count": 21,
+      "previous_count": 20,
+      "change": 1,
+      "growth_rate": 0.05
     },
     {
-      "name": "SQL",
-      "job_count": 19,
-      "previous_count": 27,
-      "change": -8,
-      "growth_rate": -0.2962962962962963
+      "name": "LLM",
+      "job_count": 20,
+      "previous_count": 18,
+      "change": 2,
+      "growth_rate": 0.1111111111111111
     },
     {
       "name": "Kubernetes",
       "job_count": 19,
-      "previous_count": 23,
-      "change": -4,
-      "growth_rate": -0.17391304347826086
+      "previous_count": 19,
+      "change": 0,
+      "growth_rate": 0.0
     },
     {
-      "name": "LLM",
-      "job_count": 18,
-      "previous_count": 23,
+      "name": "SQL",
+      "job_count": 14,
+      "previous_count": 19,
       "change": -5,
-      "growth_rate": -0.21739130434782608
+      "growth_rate": -0.2631578947368421
+    },
+    {
+      "name": "TypeScript",
+      "job_count": 13,
+      "previous_count": 0,
+      "change": 13,
+      "growth_rate": null
     },
     {
       "name": "GCP",
-      "job_count": 16,
-      "previous_count": 0,
-      "change": 16,
-      "growth_rate": null
-    },
-    {
-      "name": "JavaScript",
-      "job_count": 12,
-      "previous_count": 0,
-      "change": 12,
-      "growth_rate": null
+      "job_count": 13,
+      "previous_count": 16,
+      "change": -3,
+      "growth_rate": -0.1875
     }
   ],
   "top_roles": [
     {
       "name": "Software Engineer",
-      "job_count": 97,
-      "previous_count": 78,
-      "change": 19,
-      "growth_rate": 0.24358974358974358
+      "job_count": 96,
+      "previous_count": 97,
+      "change": -1,
+      "growth_rate": -0.010309278350515464
     },
     {
       "name": "AI Engineer",
-      "job_count": 67,
-      "previous_count": 66,
-      "change": 1,
-      "growth_rate": 0.015151515151515152
-    },
-    {
-      "name": "DevOps Engineer",
-      "job_count": 63,
-      "previous_count": 61,
-      "change": 2,
-      "growth_rate": 0.03278688524590164
+      "job_count": 66,
+      "previous_count": 67,
+      "change": -1,
+      "growth_rate": -0.014925373134328358
     },
     {
       "name": "Data Engineer",
@@ -630,53 +627,60 @@
       "growth_rate": 0.0
     },
     {
+      "name": "DevOps Engineer",
+      "job_count": 61,
+      "previous_count": 63,
+      "change": -2,
+      "growth_rate": -0.031746031746031744
+    },
+    {
       "name": "Cybersecurity",
       "job_count": 61,
-      "previous_count": 60,
-      "change": 1,
-      "growth_rate": 0.016666666666666666
+      "previous_count": 61,
+      "change": 0,
+      "growth_rate": 0.0
     },
     {
       "name": "Cloud Engineer",
-      "job_count": 34,
-      "previous_count": 60,
-      "change": -26,
-      "growth_rate": -0.43333333333333335
-    },
-    {
-      "name": "Other",
-      "job_count": 30,
-      "previous_count": 14,
-      "change": 16,
-      "growth_rate": 1.1428571428571428
-    },
-    {
-      "name": "Engineer",
-      "job_count": 30,
-      "previous_count": 0,
-      "change": 30,
-      "growth_rate": null
+      "job_count": 36,
+      "previous_count": 34,
+      "change": 2,
+      "growth_rate": 0.058823529411764705
     },
     {
       "name": "Backend Developer",
-      "job_count": 26,
-      "previous_count": 47,
-      "change": -21,
-      "growth_rate": -0.44680851063829785
+      "job_count": 28,
+      "previous_count": 26,
+      "change": 2,
+      "growth_rate": 0.07692307692307693
+    },
+    {
+      "name": "Other",
+      "job_count": 27,
+      "previous_count": 30,
+      "change": -3,
+      "growth_rate": -0.1
+    },
+    {
+      "name": "Engineer",
+      "job_count": 25,
+      "previous_count": 30,
+      "change": -5,
+      "growth_rate": -0.16666666666666666
     },
     {
       "name": "Data Scientist",
-      "job_count": 21,
-      "previous_count": 57,
-      "change": -36,
-      "growth_rate": -0.631578947368421
+      "job_count": 22,
+      "previous_count": 21,
+      "change": 1,
+      "growth_rate": 0.047619047619047616
     }
   ],
   "skills_by_country": {
     "SG": [
       {
         "name": "Cybersecurity",
-        "job_count": 69
+        "job_count": 71
       },
       {
         "name": "AWS",
@@ -684,35 +688,35 @@
       },
       {
         "name": "Java",
-        "job_count": 33
-      },
-      {
-        "name": "Python",
-        "job_count": 32
+        "job_count": 34
       },
       {
         "name": "CI/CD",
-        "job_count": 27
+        "job_count": 28
       },
       {
         "name": "React",
-        "job_count": 24
+        "job_count": 26
+      },
+      {
+        "name": "Python",
+        "job_count": 25
       },
       {
         "name": "Azure",
-        "job_count": 20
+        "job_count": 21
       },
       {
-        "name": "SQL",
-        "job_count": 19
+        "name": "LLM",
+        "job_count": 20
       },
       {
         "name": "Kubernetes",
         "job_count": 19
       },
       {
-        "name": "LLM",
-        "job_count": 18
+        "name": "SQL",
+        "job_count": 14
       }
     ]
   },
@@ -768,23 +772,24 @@
       "url": "https://www.adzuna.sg/details/6008903377?utm_medium=api"
     },
     {
-      "title": "Backend Machine Learning Engineer - SAP AI Foundation / AI Evaluation Services",
-      "company": "SAP",
+      "title": "Full Stack AI Engineer",
+      "company": "Rapsys Technologies Pte Ltd.",
       "location": "Singapore",
-      "source_query": "machine learning engineer",
+      "source_query": "AI engineer",
       "matched_skills": [
-        "AWS",
-        "Azure",
-        "Docker",
-        "GCP",
-        "Kubernetes",
-        "MLOps"
+        "JavaScript",
+        "LLM",
+        "Next.js",
+        "Node.js",
+        "React",
+        "SQL"
       ],
       "skill_groups": [
         "AI & Data",
-        "Cloud & DevOps"
+        "Backend",
+        "Frontend"
       ],
-      "url": "https://www.adzuna.sg/details/5995665398?utm_medium=api"
+      "url": "https://www.adzuna.sg/details/6022456900?utm_medium=api"
     },
     {
       "title": "Senior Machine Learning Engineer - SAP AI Foundation / AI Evaluation Services",
@@ -807,30 +812,30 @@
       "url": "https://www.adzuna.sg/details/5995665397?utm_medium=api"
     },
     {
-      "title": "Full Stack Machine Learning Engineer - SAP AI Foundation / AI Evaluation Services",
+      "title": "Backend Machine Learning Engineer - SAP AI Foundation / AI Evaluation Services",
       "company": "SAP",
       "location": "Singapore",
       "source_query": "machine learning engineer",
       "matched_skills": [
-        "Angular",
-        "Hugging Face",
-        "LangChain",
-        "MLOps",
-        "Python",
-        "React"
+        "AWS",
+        "Azure",
+        "Docker",
+        "GCP",
+        "Kubernetes",
+        "MLOps"
       ],
       "skill_groups": [
         "AI & Data",
-        "Frontend"
+        "Cloud & DevOps"
       ],
-      "url": "https://www.adzuna.sg/details/5995665400?utm_medium=api"
+      "url": "https://www.adzuna.sg/details/5995665398?utm_medium=api"
     }
   ],
   "methodology": {
     "source": "Adzuna API",
     "market": "Singapore",
-    "sampled_jobs": 510,
-    "market_matches": 5593,
+    "sampled_jobs": 502,
+    "market_matches": 5208,
     "queries": [
       "AI engineer",
       "backend developer",
